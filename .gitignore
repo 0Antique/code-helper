@@ -1,6 +1,8 @@
 ### CUSTOM ###
 application-local.yml
 application-prod.yml
+application.yml
+application-prod-sample.yml
 tmp
 
 HELP.md

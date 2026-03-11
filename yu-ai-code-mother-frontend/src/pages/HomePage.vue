@@ -163,13 +163,14 @@ onMounted(() => {
       <div class="hero-section">
         <h1 class="hero-title">AI 应用生成平台</h1>
         <p class="hero-description">一句话轻松创建网站应用</p>
+        <p class="hero-description">【求求别用vue模式，token消耗不起，呜呜呜 ~~】</p>
       </div>
 
       <!-- 用户提示词输入框 -->
       <div class="input-section">
         <a-textarea
           v-model:value="userPrompt"
-          placeholder="帮我创建个人博客网站"
+          placeholder="帮我创建个人博客网站，200行代码以内"
           :rows="4"
           :maxlength="1000"
           class="prompt-input"
